@@ -1,0 +1,186 @@
+# ============================================
+# КРИТИЧНО: Секреты и credentials
+# Эти файлы НИКОГДА не должны попасть в Git!
+# ============================================
+
+# Private keys и сертификаты
+*.key
+*.pem
+*.p12
+*.crt
+*.csr
+*.cer
+*.der
+
+# Файлы с credentials
+*credentials*
+*secret*
+*password*
+*token*
+*.env
+.env
+.env.local
+.env.*.local
+
+# Директории с секретами
+.secrets/
+secrets/
+credentials/
+
+# ============================================
+# Terraform
+# ============================================
+# State файлы содержат sensitive данные
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform.lock.hcl
+terraform.tfvars
+*.auto.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# ============================================
+# Kubernetes
+# ============================================
+# Kubeconfig содержит cluster credentials
+kubeconfig
+*.kubeconfig
+kube-config
+config.yaml
+
+# ============================================
+# Node.js / Frontend
+# ============================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.npm
+.yarn/
+.pnp.*
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Production
+.vercel
+.netlify
+
+# Testing
+coverage/
+.nyc_output
+
+# ============================================
+# IDEs и редакторы
+# ============================================
+# Могут содержать пути и настройки
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+*~
+.DS_Store
+
+# ============================================
+# Python (если будем использовать)
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv
+ENV/
+.env.example
+
+# ============================================
+# Logs
+# ============================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================================
+# Backups
+# ============================================
+*.bak
+*.backup
+*backup*
+*.old
+
+# ============================================
+# OS файлы
+# ============================================
+Thumbs.db
+.DS_Store
+desktop.ini
+.Spotlight-V100
+.Trashes
+
+# ============================================
+# Temporary
+# ============================================
+tmp/
+temp/
+*.tmp
+*.temp
+
+# ============================================
+# Archives
+# ============================================
+*.zip
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.tar
+*.gz
+
+# ============================================
+# Cloud Provider Credentials
+# ============================================
+
+# GCP
+gcp-credentials.json
+service-account*.json
+*-key.json
+key.json
+application_default_credentials.json
+
+# AWS (на случай если будем использовать)
+.aws/credentials
+.aws/config
+
+# Azure
+.azure/
+
+# ============================================
+# Helm
+# ============================================
+charts/
+Chart.lock
+requirements.lock
+
+# ============================================
+# Docker
+# ============================================
+# Docker может создавать временные файлы
+.dockerignore
+
+# ============================================
+# Local development
+# ============================================
+.local/
+local/
+.cache/
